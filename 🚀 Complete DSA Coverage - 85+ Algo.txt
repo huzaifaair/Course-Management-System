@@ -1,0 +1,178 @@
+🚀 Complete DSA Coverage - 85+ Algorithms:
+BEGINNER LEVEL:
+Arrays/Vectors
+
+Strings
+
+Linked Lists (Singly, Doubly)
+
+Stacks
+
+Queues
+
+Hash Tables
+
+Basic Sorting (Bubble, Selection, Insertion)
+
+INTERMEDIATE LEVEL:
+Trees (Binary Search Trees)
+
+AVL Trees
+
+Red-Black Trees
+
+B-Trees
+
+B+ Trees
+
+Heaps
+
+Priority Queues
+
+Hash Maps
+
+Graphs
+
+DFS/BFS
+
+Dijkstra's Algorithm
+
+Bellman-Ford
+
+Floyd-Warshall
+
+Topological Sort
+
+Kruskal's MST
+
+Prim's MST
+
+ADVANCED LEVEL:
+Segment Trees
+
+Fenwick Trees
+
+Sparse Tables
+
+Tries
+
+Suffix Arrays
+
+Bloom Filters
+
+Skip Lists
+
+Disjoint Set Union
+
+Strongly Connected Components
+
+Articulation Points
+
+Bridges
+
+Maximum Flow (Edmonds-Karp)
+
+Minimum Cut
+
+Aho-Corasick
+
+KMP Algorithm
+
+Rabin-Karp
+
+Z-Algorithm
+
+Manacher's Algorithm
+
+SEARCHING & SORTING:
+Linear Search
+
+Binary Search
+
+Jump Search
+
+Interpolation Search
+
+Exponential Search
+
+Merge Sort
+
+Quick Sort
+
+Heap Sort
+
+Counting Sort
+
+Radix Sort
+
+Bucket Sort
+
+DYNAMIC PROGRAMMING:
+0/1 Knapsack
+
+Longest Common Subsequence
+
+Matrix Chain Multiplication
+
+Coin Change
+
+Edit Distance
+
+Longest Increasing Subsequence
+
+Maximum Subarray Sum (Kadane's)
+
+Fibonacci with Memoization
+
+GREEDY ALGORITHMS:
+Activity Selection
+
+Huffman Coding
+
+Fractional Knapsack
+
+BACKTRACKING:
+N-Queens
+
+Sudoku Solver
+
+Permutations
+
+Combinations
+
+Subset Sum
+
+Rat in a Maze
+
+Knight's Tour
+
+Tug of War
+
+Hamiltonian Cycle
+
+M-Coloring
+
+Word Break
+
+Generate Parentheses
+
+BIT MANIPULATION:
+Count Set Bits
+
+Check Power of Two
+
+Find Single Number
+
+Subset Generation
+
+Find Two Single Numbers
+
+Bitwise Addition
+
+Bitwise Multiplication
+
+Reverse Bits
+
+Find Missing Number
+
+Divide Without Division
